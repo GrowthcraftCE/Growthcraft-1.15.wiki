@@ -24,6 +24,9 @@ data/minecraft/tags/blocks/wooden_fences.json
 ```
 
 ### Add the blockstate and models
+
+The default model is the center fence post with the rope tied around it. If it is connected to a rope block, then the sided property will equal one. If it is connected to a fence, the sided property will equal two.
+
 ```
 {
   "multipart": [
