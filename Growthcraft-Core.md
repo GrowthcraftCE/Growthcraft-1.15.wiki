@@ -5,4 +5,8 @@ Salt is primarily used for crafting cheese (Growthcraft Milk). Salt is generated
 
 ## Crowbar
 The crowbar comes in sixteen different colors. Currently it does not have a use. In the future it will be used for rotating blocks.
+
+## Rope
+
+Rope is used for growing Hops and Grapes. 
  
